@@ -1,0 +1,21 @@
+{
+  "watchFolder": "./casino-games",
+  "servers": [
+    {
+      "name": "FTP1",
+      "hostEnv": "FTP1_HOST",
+      "userEnv": "FTP1_USER",
+      "passwordEnv": "FTP1_PASSWORD",
+      "remotePath": "/public/assets/games/",
+      "cssRemotePath": "/public/css/style-games.css"
+    },
+    {
+      "name": "FTP2",
+      "hostEnv": "FTP2_HOST",
+      "userEnv": "FTP2_USER",
+      "passwordEnv": "FTP2_PASSWORD",
+      "remotePath": "/public/assets/games/",
+      "cssRemotePath": "/public/css/style-games.css"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "game-publisher",
+  "version": "1.0.0",
+  "description": "Interactive FTPS publisher for casino game assets and CSS files.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "check": "node --check src/index.js && node --check src/logger.js && node --check src/ftp/ftp.js && node --check src/ftp/download-css.js && node --check src/ftp/upload-css.js && node --check src/watchers/watch-images.js && node --check src/watchers/watch-css.js && node --check src/ui/banner.js && node --check src/ui/prompts.js && node --check src/ui/progress.js",
+    "test": "npm run check"
+  },
+  "keywords": [
+    "ftps",
+    "file-watcher",
+    "publisher"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "basic-ftp": "^6.0.1",
+    "chokidar": "^5.0.0",
+    "dotenv": "^17.4.2",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
